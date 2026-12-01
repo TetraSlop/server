@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "Unofficial server for the PC version of Tetra Master"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = ["pydantic==2.13.5", "construct==2.10.70"]
+dependencies = ["pydantic==2.14.4", "construct==2.10.70"]
 license = "GPL-3.0-only"
 license-files = ["LICENSE"]
 
