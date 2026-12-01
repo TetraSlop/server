@@ -17,12 +17,12 @@ Repository = "https://github.com/TetraSlop/server"
 Issues = "https://github.com/TetraSlop/server/issues"
 
 [project.optional-dependencies]
-admin = ["starlette-admin==1.0.3", "starlette==1.10.0", "uvicorn==0.54.0"]
+admin = ["starlette-admin==1.0.4", "starlette==1.10.0", "uvicorn==0.54.0"]
 postgres = [
     "SQLAlchemy==2.1.9", "alembic==1.20.1",
     "psycopg[binary]==3.3.9",
 ]
-dev = ["ruff==0.17.6", "build>=1.2,<2", "httpx==0.28.1"]
+dev = ["ruff==0.17.6", "build>=1.2,<2", "httpx==0.29.0"]
 
 [project.scripts]
 tmserver = "tmserver.cli.serve:main"
